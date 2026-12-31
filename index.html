@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>★ CYBER-WIN 9000 ★ - 90s Winning Code Generator!</title>
+  <style>
+    /* ==========================================================================
+       1990s RETRO / GEOCITIES / WINDOWS 95 AESTHETIC STYLESHEET
+       Pure Vanilla CSS - No Modern Frameworks
+       ========================================================================== */
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background-color: #000033;
+      /* Classic 90s tiled starfield background using pure CSS radial gradients */
+      background-image:
+        radial-gradient(white, rgba(255, 255, 255, 0.2) 2px, transparent 3px),
+        radial-gradient(#00ffff, rgba(0, 255, 255, 0.15) 1px, transparent 2px),
+        radial-gradient(#ffff00, rgba(255, 255, 0, 0.15) 1px, transparent 2px),
+        radial-gradient(#ff00ff, rgba(255, 0, 255, 0.1) 2px, transparent 3px);
+      background-size: 180px 180px, 120px 120px, 90px 90px, 240px 240px;
+      background-position: 0 0, 40px 60px, 10px 20px, 80px 110px;
+      color: #ffffff;
+      font-family: "Times New Roman", Times, serif;
+      overflow-x: hidden;
+    }
+
+    /* ==========================================================================
+       TOP SCROLLING MARQUEE BANNER
+       ========================================================================== */
+    .marquee-bar {
+      width: 100%;
+      background-color: #000080;
+      border-top: 2px solid #00ffff;
+      border-bottom: 2px solid #00ffff;
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 6px 0;
+      box-shadow: 0 4px 0 #000000;
+    }
+
+    .marquee-text {
+      display: inline-block;
+      padding-left: 100%;
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+      font-size: 15px;
+      color: #ffff00;
+      text-shadow: 1px 1px 0 #ff00ff;
+      animation: retro-marquee 18s linear infinite;
+    }
+
+    @keyframes retro-marquee {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* ==========================================================================
+       MAIN PAGE CONTAINER
+       ========================================================================== */
+    .page-wrapper {
+      width: 95%;
+      max-width: 760px;
+      margin: 18px auto 32px auto;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ==========================================================================
+       HEADER & BLINKING VISITOR BADGE
+       ========================================================================== */
+    .header-box {
+      margin-bottom: 18px;
+    }
+
+    .title-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .retro-title {
+      margin: 0;
+      font-family: "Comic Sans MS", "Times New Roman", cursive, serif;
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      color: #ffff00;
+      text-shadow:
+        3px 3px 0 #ff00ff,
+        -2px -2px 0 #00ffff,
+        4px 4px 0 #000000;
+      letter-spacing: 2px;
+    }
+
+    .subtitle {
+      margin: 4px 0 12px 0;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 14px;
+      color: #00ff00;
+      background-color: #000000;
+      display: inline-block;
+      padding: 4px 10px;
+      border: 1px dashed #00ffff;
+    }
+
+    .visitor-badge {
+      display: inline-block;
+      background-color: #ff0000;
+      color: #ffff00;
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+      font-size: clamp(0.85rem, 2.5vw, 1.05rem);
+      padding: 6px 14px;
+      border: 3px outset #ffff00;
+      box-shadow: 4px 4px 0 #000000;
+      animation: retro-blink 0.9s steps(2, start) infinite;
+      margin-top: 4px;
+    }
+
+    @keyframes retro-blink {
+      0%, 60% {
+        background-color: #ff0000;
+        color: #ffff00;
+      }
+      61%, 100% {
+        background-color: #ffff00;
+        color: #ff0000;
+      }
+    }
+
+    /* ==========================================================================
+       WINDOWS 95 BEVELED WINDOW PANEL
+       ========================================================================== */
+    .win95-window {
+      background-color: #c0c0c0;
+      color: #000000;
+      border-top: 3px solid #ffffff;
+      border-left: 3px solid #ffffff;
+      border-right: 3px solid #404040;
+      border-bottom: 3px solid #404040;
+      box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.75);
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    .win95-titlebar {
+      background: linear-gradient(90deg, #000080 0%, #1084d0 100%);
+      color: #ffffff;
+      padding: 5px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: "MS Sans Serif", Arial, sans-serif;
+      font-weight: bold;
+      font-size: 13px;
+      user-select: none;
+    }
+
+    .win95-titlebar-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .win95-controls {
+      display: flex;
+      gap: 3px;
+    }
+
+    .win95-ctrl-btn {
+      width: 20px;
+      height: 18px;
+      background-color: #c0c0c0;
+      color: #000000;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      font-family: "Courier New", monospace;
+      font-weight: bold;
+      font-size: 11px;
+      line-height: 14px;
+      text-align: center;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .win95-ctrl-btn:active {
+      border-top: 2px solid #404040;
+      border-left: 2px solid #404040;
+      border-right: 2px solid #ffffff;
+      border-bottom: 2px solid #ffffff;
+    }
+
+    .win95-menubar {
+      background-color: #c0c0c0;
+      border-bottom: 1px solid #808080;
+      padding: 4px 10px;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .menu-items span {
+      margin-right: 12px;
+      cursor: default;
+    }
+
+    .menu-items span u {
+      text-decoration: underline;
+    }
+
+    .sound-toggle {
+      background-color: #c0c0c0;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      font-family: "Courier New", monospace;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 8px;
+      cursor: pointer;
+    }
+
+    .sound-toggle:active {
+      border-top: 2px solid #404040;
+      border-left: 2px solid #404040;
+      border-right: 2px solid #ffffff;
+      border-bottom: 2px solid #ffffff;
+    }
+
+    .win95-body {
+      padding: 16px;
+    }
+
+    /* ==========================================================================
+       SLOT-MACHINE WINNING CODE DISPLAY
+       ========================================================================== */
+    .slot-machine-frame {
+      background-color: #000000;
+      border-top: 4px solid #404040;
+      border-left: 4px solid #404040;
+      border-right: 4px solid #ffffff;
+      border-bottom: 4px solid #ffffff;
+      padding: 18px 12px;
+      text-align: center;
+      margin-bottom: 14px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .slot-label {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12px;
+      color: #00ffff;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .code-display {
+      font-family: "Courier New", Courier, monospace;
+      font-size: clamp(1.35rem, 4.5vw, 2.3rem);
+      font-weight: bold;
+      color: #00ff00;
+      text-shadow: 0 0 8px #00ff00;
+      letter-spacing: 3px;
+      padding: 8px 4px;
+      background-color: #001a00;
+      border: 2px inset #008000;
+      word-break: break-all;
+      transition: color 0.15s;
+    }
+
+    .code-display.rolling {
+      color: #ffff00;
+      text-shadow: 0 0 8px #ffff00;
+    }
+
+    .code-display.jackpot {
+      color: #00ff00;
+      text-shadow: 0 0 12px #00ff00, 0 0 4px #ffffff;
+      animation: jackpot-flash 0.35s ease-in-out 3;
+    }
+
+    @keyframes jackpot-flash {
+      0%, 100% { background-color: #001a00; }
+      50% { background-color: #004d00; }
+    }
+
+    .status-line {
+      margin-top: 8px;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 13px;
+      color: #ff00ff;
+      min-height: 18px;
+    }
+
+    /* ==========================================================================
+       CHUNKY 3D BEVELED BUTTONS
+       ========================================================================== */
+    .button-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .btn-generate {
+      background-color: #00cc00;
+      color: #000000;
+      font-family: "Comic Sans MS", "Courier New", sans-serif;
+      font-size: clamp(1rem, 3vw, 1.25rem);
+      font-weight: bold;
+      padding: 14px 24px;
+      border-top: 4px solid #80ff80;
+      border-left: 4px solid #80ff80;
+      border-right: 4px solid #004d00;
+      border-bottom: 4px solid #004d00;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      box-shadow: 3px 3px 0 #000000;
+      transition: transform 0.05s;
+    }
+
+    .btn-generate:hover:not(:disabled) {
+      background-color: #00ff00;
+    }
+
+    .btn-generate:active:not(:disabled) {
+      border-top: 4px solid #004d00;
+      border-left: 4px solid #004d00;
+      border-right: 4px solid #80ff80;
+      border-bottom: 4px solid #80ff80;
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 #000000;
+    }
+
+    .btn-generate:disabled {
+      background-color: #808080;
+      color: #c0c0c0;
+      cursor: wait;
+    }
+
+    .btn-win95 {
+      background-color: #c0c0c0;
+      color: #000000;
+      font-family: "MS Sans Serif", Arial, sans-serif;
+      font-size: 14px;
+      font-weight: bold;
+      padding: 12px 18px;
+      border-top: 3px solid #ffffff;
+      border-left: 3px solid #ffffff;
+      border-right: 3px solid #404040;
+      border-bottom: 3px solid #404040;
+      cursor: pointer;
+    }
+
+    .btn-win95:hover:not(:disabled) {
+      background-color: #d4d4d4;
+    }
+
+    .btn-win95:active:not(:disabled) {
+      border-top: 3px solid #404040;
+      border-left: 3px solid #404040;
+      border-right: 3px solid #ffffff;
+      border-bottom: 3px solid #ffffff;
+    }
+
+    .btn-win95:disabled {
+      color: #808080;
+      cursor: not-allowed;
+    }
+
+    .copy-feedback {
+      text-align: center;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 13px;
+      font-weight: bold;
+      color: #000080;
+      background-color: #ffff99;
+      border: 1px solid #000080;
+      padding: 5px 10px;
+      margin-bottom: 14px;
+      display: none;
+    }
+
+    .copy-feedback.visible {
+      display: block;
+    }
+
+    /* ==========================================================================
+       HISTORY LOG PANEL (WIN95 INSET LISTBOX)
+       ========================================================================== */
+    .history-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .btn-clear {
+      background-color: #c0c0c0;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      font-weight: bold;
+      padding: 3px 8px;
+      cursor: pointer;
+    }
+
+    .btn-clear:active {
+      border-top: 2px solid #404040;
+      border-left: 2px solid #404040;
+      border-right: 2px solid #ffffff;
+      border-bottom: 2px solid #ffffff;
+    }
+
+    .history-box {
+      background-color: #ffffff;
+      color: #000000;
+      border-top: 3px solid #404040;
+      border-left: 3px solid #404040;
+      border-right: 3px solid #ffffff;
+      border-bottom: 3px solid #ffffff;
+      height: 150px;
+      overflow-y: auto;
+      padding: 6px;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 13px;
+    }
+
+    .history-empty {
+      color: #808080;
+      text-align: center;
+      padding-top: 48px;
+      font-style: italic;
+    }
+
+    .history-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 4px 6px;
+      border-bottom: 1px dotted #c0c0c0;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .history-item:nth-child(odd) {
+      background-color: #f0f0f0;
+    }
+
+    .history-code {
+      font-weight: bold;
+      color: #000080;
+    }
+
+    .history-time {
+      font-size: 11px;
+      color: #666666;
+    }
+
+    .btn-mini-copy {
+      background-color: #c0c0c0;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      font-family: "Courier New", monospace;
+      font-size: 11px;
+      font-weight: bold;
+      padding: 2px 6px;
+      cursor: pointer;
+    }
+
+    .btn-mini-copy:active {
+      border-top: 2px solid #404040;
+      border-left: 2px solid #404040;
+      border-right: 2px solid #ffffff;
+      border-bottom: 2px solid #ffffff;
+    }
+
+    /* Win95 Status Bar at Bottom of Window */
+    .win95-statusbar {
+      display: flex;
+      justify-content: space-between;
+      background-color: #c0c0c0;
+      border-top: 2px solid #808080;
+      padding: 4px 8px;
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      color: #000000;
+    }
+
+    .statusbar-cell {
+      border-top: 1px solid #808080;
+      border-left: 1px solid #808080;
+      border-right: 1px solid #ffffff;
+      border-bottom: 1px solid #ffffff;
+      padding: 2px 8px;
+    }
+
+    /* ==========================================================================
+       UNDER CONSTRUCTION HAZARD DIVIDER
+       ========================================================================== */
+    .construction-bar {
+      height: 12px;
+      width: 100%;
+      background: repeating-linear-gradient(
+        -45deg,
+        #ffff00,
+        #ffff00 10px,
+        #000000 10px,
+        #000000 20px
+      );
+      border: 2px solid #ffffff;
+      margin: 18px 0;
+    }
+
+    /* ==========================================================================
+       FOOTER: RETRO HIT COUNTER & NETSCAPE BADGES
+       ========================================================================== */
+    .footer-section {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .hit-counter-wrap {
+      margin-bottom: 14px;
+    }
+
+    .hit-counter-label {
+      font-family: "Times New Roman", serif;
+      font-size: 14px;
+      color: #00ffff;
+      margin-bottom: 6px;
+    }
+
+    .hit-counter {
+      display: inline-flex;
+      background-color: #000000;
+      border: 3px inset #808080;
+      padding: 3px 5px;
+      gap: 2px;
+    }
+
+    .counter-digit {
+      background-color: #111111;
+      color: #ff3333;
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+      font-size: 20px;
+      padding: 2px 6px;
+      border: 1px solid #333333;
+      text-shadow: 0 0 6px #ff0000;
+    }
+
+    .badges-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    /* Classic 88x31-inspired 1990s web badges */
+    .retro-badge {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-width: 110px;
+      padding: 4px 8px;
+      border: 2px outset #ffffff;
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      font-weight: bold;
+      line-height: 1.2;
+      text-decoration: none;
+      box-shadow: 2px 2px 0 #000000;
+    }
+
+    .badge-netscape {
+      background: linear-gradient(180deg, #003366, #006699);
+      color: #ffffff;
+      border-color: #00ffff;
+    }
+
+    .badge-resolution {
+      background-color: #000000;
+      color: #00ff00;
+      border-color: #00ff00;
+    }
+
+    .badge-notepad {
+      background-color: #ffffcc;
+      color: #000080;
+      border-color: #c0c0c0;
+    }
+
+    .badge-y2k {
+      background-color: #800080;
+      color: #ffff00;
+      border-color: #ff00ff;
+    }
+
+    .copyright-text {
+      font-family: "Times New Roman", serif;
+      font-size: 12px;
+      color: #cccccc;
+      margin-top: 8px;
+    }
+
+    .copyright-text a {
+      color: #00ffff;
+    }
+
+    /* ==========================================================================
+       VISUAL CONFETTI / STARBURST PARTICLES
+       ========================================================================== */
+    .confetti-particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      font-family: "Courier New", monospace;
+      font-weight: bold;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP SCROLLING MARQUEE BANNER -->
+  <div class="marquee-bar">
+    <div class="marquee-text">
+      ★ WELCOME TO CYBER-WIN 9000! ★ PRESS THE BIG GREEN BUTTON FOR YOUR OFFICIAL 1990s WINNING CODE! ★ 100% Y2K COMPLIANT! ★ SIGN MY GUESTBOOK! ★ FREE CYBER PRIZES! ★
+    </div>
+  </div>
+
+  <!-- MAIN CENTERED CONTAINER -->
+  <div class="page-wrapper">
+
+    <!-- HEADER WITH PIXEL TROPHY & BLINKING VISITOR BADGE -->
+    <div class="header-box">
+      <div class="title-row">
+        <!-- Inline Pixel-Art Trophy SVG -->
+        <svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-label="Retro Pixel Trophy">
+          <rect x="4" y="1" width="8" height="2" fill="#ffff00"/>
+          <rect x="2" y="3" width="2" height="4" fill="#ffcc00"/>
+          <rect x="12" y="3" width="2" height="4" fill="#ffcc00"/>
+          <rect x="4" y="3" width="8" height="5" fill="#ffff00"/>
+          <rect x="5" y="4" width="2" height="2" fill="#ffffff"/>
+          <rect x="5" y="8" width="6" height="2" fill="#ffcc00"/>
+          <rect x="7" y="10" width="2" height="2" fill="#ff9900"/>
+          <rect x="5" y="12" width="6" height="2" fill="#ffcc00"/>
+          <rect x="4" y="14" width="8" height="2" fill="#804000"/>
+        </svg>
+
+        <h1 class="retro-title">CYBER-WIN 9000</h1>
+
+        <!-- Inline Pixel-Art Star SVG -->
+        <svg width="44" height="44" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-label="Retro Pixel Star">
+          <rect x="7" y="1" width="2" height="3" fill="#00ffff"/>
+          <rect x="6" y="4" width="4" height="2" fill="#00ffff"/>
+          <rect x="2" y="6" width="12" height="2" fill="#ffff00"/>
+          <rect x="4" y="8" width="8" height="2" fill="#ffff00"/>
+          <rect x="5" y="10" width="6" height="2" fill="#ff00ff"/>
+          <rect x="3" y="12" width="3" height="2" fill="#ff00ff"/>
+          <rect x="10" y="12" width="3" height="2" fill="#ff00ff"/>
+        </svg>
+      </div>
+
+      <div class="subtitle">
+        &gt;&gt; THE INFORMATION SUPERHIGHWAY'S #1 WINNING CODE GENERATOR &lt;&lt;
+      </div>
+      <br>
+      <div class="visitor-badge" id="visitorBadge">
+        ★ CONGRATULATIONS! YOU ARE VISITOR #001,337 ★
+      </div>
+    </div>
+
+    <!-- WINDOWS 95 APPLICATION WINDOW -->
+    <div class="win95-window">
+      <!-- Title Bar -->
+      <div class="win95-titlebar">
+        <div class="win95-titlebar-left">
+          <span>💾</span>
+          <span>WIN_CODE_GEN.EXE - [CyberJackpot v4.0]</span>
+        </div>
+        <div class="win95-controls">
+          <button class="win95-ctrl-btn" type="button" title="Minimize">_</button>
+          <button class="win95-ctrl-btn" type="button" title="Maximize">□</button>
+          <button class="win95-ctrl-btn" type="button" title="Close">X</button>
+        </div>
+      </div>
+
+      <!-- Menu Bar -->
+      <div class="win95-menubar">
+        <div class="menu-items">
+          <span><u>F</u>ile</span>
+          <span><u>E</u>dit</span>
+          <span><u>W</u>in</span>
+          <span><u>H</u>elp</span>
+        </div>
+        <button id="soundToggleBtn" class="sound-toggle" type="button">
+          🔊 8-BIT SFX: ON
+        </button>
+      </div>
+
+      <!-- Main Window Body -->
+      <div class="win95-body">
+
+        <!-- Slot-Machine Display -->
+        <div class="slot-machine-frame">
+          <div class="slot-label">*** OFFICIAL WINNING CODE TERMINAL ***</div>
+          <div class="code-display" id="codeDisplay">WIN-90S-????-????</div>
+          <div class="status-line" id="statusLine">READY! CLICK THE BUTTON TO ROLL YOUR CODE!</div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="button-row">
+          <button id="generateBtn" class="btn-generate" type="button">
+            ★ GENERATE WINNING CODE ★
+          </button>
+          <button id="copyBtn" class="btn-win95" type="button" disabled>
+            📋 COPY CODE
+          </button>
+        </div>
+
+        <!-- Inline Copy Feedback Message Box (No alert()) -->
+        <div id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></div>
+
+        <!-- History Log Section -->
+        <div class="history-header">
+          <span>📜 GENERATED CODES LOG (<span id="logCount">0</span>)</span>
+          <button id="clearLogBtn" class="btn-clear" type="button">CLEAR LOG</button>
+        </div>
+
+        <div class="history-box" id="historyBox">
+          <div class="history-empty">No winning codes generated yet. Give it a spin!</div>
+        </div>
+      </div>
+
+      <!-- Win95 Status Bar -->
+      <div class="win95-statusbar">
+        <div class="statusbar-cell">Status: Connected (56k Modem)</div>
+        <div class="statusbar-cell" id="lastGenStatus">Codes Won: 0</div>
+      </div>
+    </div>
+
+    <!-- UNDER CONSTRUCTION HAZARD STRIPE -->
+    <div class="construction-bar" title="Under Construction Since 1997"></div>
+
+    <!-- FOOTER WITH HIT COUNTER & NETSCAPE BADGES -->
+    <div class="footer-section">
+      <div class="hit-counter-wrap">
+        <div class="hit-counter-label">Total Cyber-Hits Since 1997:</div>
+        <div class="hit-counter" id="hitCounter" aria-label="Retro Hit Counter">
+          <span class="counter-digit">0</span>
+          <span class="counter-digit">0</span>
+          <span class="counter-digit">1</span>
+          <span class="counter-digit">3</span>
+          <span class="counter-digit">3</span>
+          <span class="counter-digit">7</span>
+        </div>
+      </div>
+
+      <div class="badges-row">
+        <div class="retro-badge badge-netscape">
+          <span>BEST VIEWED IN</span>
+          <span>NETSCAPE NAVIGATOR 4.0</span>
+        </div>
+        <div class="retro-badge badge-resolution">
+          <span>OPTIMIZED FOR</span>
+          <span>800 x 600</span>
+        </div>
+        <div class="retro-badge badge-notepad">
+          <span>MADE WITH</span>
+          <span>NOTEPAD.EXE</span>
+        </div>
+        <div class="retro-badge badge-y2k">
+          <span>★ 100% ★</span>
+          <span>Y2K COMPLIANT</span>
+        </div>
+      </div>
+
+      <div class="copyright-text">
+        © 1997-1999 Cyber-Win 9000 WebRing • All Rights Reserved •
+        <a href="#top" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Back to Top ↑</a>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    /* ==========================================================================
+       CYBER-WIN 9000 - PURE VANILLA JAVASCRIPT LOGIC
+       Handles slot-machine rolling, unique code generation, clipboard copying,
+       history log, hit counter, visual starburst confetti, and 8-bit Web Audio.
+       ========================================================================== */
+
+    (function () {
+      // DOM Elements
+      const codeDisplay = document.getElementById('codeDisplay');
+      const statusLine = document.getElementById('statusLine');
+      const generateBtn = document.getElementById('generateBtn');
+      const copyBtn = document.getElementById('copyBtn');
+      const copyFeedback = document.getElementById('copyFeedback');
+      const historyBox = document.getElementById('historyBox');
+      const logCount = document.getElementById('logCount');
+      const clearLogBtn = document.getElementById('clearLogBtn');
+      const lastGenStatus = document.getElementById('lastGenStatus');
+      const hitCounterEl = document.getElementById('hitCounter');
+      const soundToggleBtn = document.getElementById('soundToggleBtn');
+
+      // Application State
+      let currentCode = '';
+      let isRolling = false;
+      let soundEnabled = true;
+      let hitCount = 1337;
+      let historyLog = [];
+      let audioCtx = null;
+
+      // Retro 90s Prefixes & Characters
+      const PREFIXES = ['WIN-90S', 'RAD-99X', 'CYB-WIN', 'MAX-95X', 'PRO-WIN'];
+      const CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+
+      /**
+       * Generates a random 4-character alphanumeric block.
+       */
+      function randomBlock(length) {
+        let out = '';
+        for (let i = 0; i < length; i++) {
+          out += CHARS.charAt(Math.floor(Math.random() * CHARS.length));
+        }
+        return out;
+      }
+
+      /**
+       * Generates a unique formatted winning code (e.g., WIN-90S-XXXX-XXXX).
+       */
+      function createWinningCode() {
+        const prefix = PREFIXES[Math.floor(Math.random() * PREFIXES.length)];
+        return prefix + '-' + randomBlock(4) + '-' + randomBlock(4);
+      }
+
+      /**
+       * Plays a lightweight 8-bit retro beep using Web Audio API (no external files).
+       */
+      function playBeep(freq, duration, type) {
+        if (!soundEnabled) return;
+        try {
+          if (!audioCtx) {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContextClass) return;
+            audioCtx = new AudioContextClass();
+          }
+          if (audioCtx.state === 'suspended') {
+            audioCtx.resume();
+          }
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = type || 'square';
+          osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+          gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + duration);
+        } catch (err) {
+          // Silently ignore audio errors if blocked by browser policy
+        }
+      }
+
+      /**
+       * Plays a celebratory 3-note 8-bit fanfare when a winning code lands.
+       */
+      function playWinFanfare() {
+        if (!soundEnabled) return;
+        playBeep(523.25, 0.1, 'square'); // C5
+        setTimeout(() => playBeep(659.25, 0.1, 'square'), 90); // E5
+        setTimeout(() => playBeep(783.99, 0.12, 'square'), 180); // G5
+        setTimeout(() => playBeep(1046.5, 0.25, 'square'), 280); // C6
+      }
+
+      /**
+       * Updates the retro LED hit counter digits.
+       */
+      function updateHitCounter() {
+        hitCount += 1;
+        const padded = String(hitCount).padStart(6, '0');
+        hitCounterEl.innerHTML = '';
+        for (let i = 0; i < padded.length; i++) {
+          const span = document.createElement('span');
+          span.className = 'counter-digit';
+          span.textContent = padded[i];
+          hitCounterEl.appendChild(span);
+        }
+      }
+
+      /**
+       * Launches retro starburst / confetti particles from the center of the screen.
+       */
+      function launchRetroConfetti() {
+        const symbols = ['★', '✦', 'WIN!', '♦', '●', '▲', '90s'];
+        const colors = ['#ffff00', '#00ffff', '#ff00ff', '#00ff00', '#ff3333', '#ffffff'];
+        const rect = codeDisplay.getBoundingClientRect();
+        const originX = rect.left + rect.width / 2;
+        const originY = rect.top + rect.height / 2;
+
+        for (let i = 0; i < 28; i++) {
+          const el = document.createElement('div');
+          el.className = 'confetti-particle';
+          el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+          el.style.color = colors[Math.floor(Math.random() * colors.length)];
+          el.style.fontSize = (12 + Math.floor(Math.random() * 12)) + 'px';
+          el.style.left = originX + 'px';
+          el.style.top = originY + 'px';
+          document.body.appendChild(el);
+
+          const angle = Math.random() * Math.PI * 2;
+          const speed = 3 + Math.random() * 7;
+          let vx = Math.cos(angle) * speed;
+          let vy = Math.sin(angle) * speed - 3;
+          let x = originX;
+          let y = originY;
+          let opacity = 1;
+          let frame = 0;
+
+          function animateParticle() {
+            frame++;
+            x += vx;
+            y += vy;
+            vy += 0.22; // gravity
+            opacity -= 0.022;
+            el.style.left = x + 'px';
+            el.style.top = y + 'px';
+            el.style.opacity = opacity;
+
+            if (opacity > 0 && frame < 60) {
+              requestAnimationFrame(animateParticle);
+            } else {
+              el.remove();
+            }
+          }
+          requestAnimationFrame(animateParticle);
+        }
+      }
+
+      /**
+       * Copies a given string to the clipboard using document.execCommand('copy')
+       * for maximum compatibility across iframes and browsers.
+       */
+      function copyToClipboard(text) {
+        if (!text) return;
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.style.position = 'fixed';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          showFeedback('✔ COPIED TO CLIPBOARD: ' + text);
+          playBeep(880, 0.08, 'triangle');
+        } catch (err) {
+          showFeedback('⚠ COULD NOT COPY AUTOMATICALLY. SELECT CODE MANUALLY.');
+        }
+        document.body.removeChild(tempInput);
+      }
+
+      /**
+       * Displays a temporary inline feedback banner.
+       */
+      let feedbackTimer = null;
+      function showFeedback(message) {
+        copyFeedback.textContent = message;
+        copyFeedback.classList.add('visible');
+        clearTimeout(feedbackTimer);
+        feedbackTimer = setTimeout(() => {
+          copyFeedback.classList.remove('visible');
+        }, 2800);
+      }
+
+      /**
+       * Renders the history log inside the Win95 inset listbox.
+       */
+      function renderHistory() {
+        logCount.textContent = historyLog.length;
+        lastGenStatus.textContent = 'Codes Won: ' + historyLog.length;
+
+        if (historyLog.length === 0) {
+          historyBox.innerHTML = '<div class="history-empty">No winning codes generated yet. Give it a spin!</div>';
+          return;
+        }
+
+        historyBox.innerHTML = '';
+        historyLog.forEach((entry, index) => {
+          const row = document.createElement('div');
+          row.className = 'history-item';
+
+          const left = document.createElement('div');
+          left.innerHTML =
+            '<span class="history-code">#' + (historyLog.length - index) + ' ' + entry.code + '</span> ' +
+            '<span class="history-time">[' + entry.time + ']</span>';
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn-mini-copy';
+          btn.textContent = 'COPY';
+          btn.addEventListener('click', function () {
+            copyToClipboard(entry.code);
+          });
+
+          row.appendChild(left);
+          row.appendChild(btn);
+          historyBox.appendChild(row);
+        });
+      }
+
+      /**
+       * Runs the slot-machine rolling animation and lands on a unique winning code.
+       */
+      function startSlotRoll() {
+        if (isRolling) return;
+        isRolling = true;
+        generateBtn.disabled = true;
+        copyBtn.disabled = true;
+        codeDisplay.classList.remove('jackpot');
+        codeDisplay.classList.add('rolling');
+        statusLine.textContent = 'ROLLING CYBER-REELS... PLEASE WAIT...';
+
+        let ticks = 0;
+        const totalTicks = 18;
+        const finalCode = createWinningCode();
+
+        const interval = setInterval(() => {
+          ticks++;
+          codeDisplay.textContent = createWinningCode();
+          playBeep(260 + ticks * 25, 0.04, 'square');
+
+          if (ticks >= totalTicks) {
+            clearInterval(interval);
+            currentCode = finalCode;
+            codeDisplay.textContent = finalCode;
+            codeDisplay.classList.remove('rolling');
+            codeDisplay.classList.add('jackpot');
+            statusLine.textContent = '★ JACKPOT! UNIQUE WINNING CODE UNLOCKED! ★';
+
+            isRolling = false;
+            generateBtn.disabled = false;
+            copyBtn.disabled = false;
+
+            const now = new Date();
+            const timeStr = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+            historyLog.unshift({ code: finalCode, time: timeStr });
+            renderHistory();
+            updateHitCounter();
+            playWinFanfare();
+            launchRetroConfetti();
+          }
+        }, 65);
+      }
+
+      // Event Listeners
+      generateBtn.addEventListener('click', startSlotRoll);
+
+      copyBtn.addEventListener('click', function () {
+        if (currentCode) {
+          copyToClipboard(currentCode);
+        }
+      });
+
+      clearLogBtn.addEventListener('click', function () {
+        historyLog = [];
+        renderHistory();
+        showFeedback('🗑 HISTORY LOG CLEARED!');
+      });
+
+      soundToggleBtn.addEventListener('click', function () {
+        soundEnabled = !soundEnabled;
+        soundToggleBtn.textContent = soundEnabled ? '🔊 8-BIT SFX: ON' : '🔇 8-BIT SFX: OFF';
+        if (soundEnabled) playBeep(660, 0.07, 'square');
+      });
+    })();
+  </script>
+</body>
+</html>
